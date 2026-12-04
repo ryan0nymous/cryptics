@@ -1,0 +1,2 @@
+{"id": "deletion_001", "device": "deletion", "answer": "PANE", "length": 4, "fodder": ["plane"], "indicator": "losing L", "definition": "window glass", "surface": "Plane losing L gives window glass (4)", "status": "approved", "notes": "made-up sample clue", "book_order": 1}
+{"id": "deletion_002", "device": "deletion", "answer": "BARD", "length": 4, "fodder": ["board"], "indicator": "leaves O out of", "definition": "Poet", "surface": "Poet leaves O out of board (4)", "status": "approved", "notes": "made-up sample clue", "book_order": 2}

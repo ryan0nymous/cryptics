@@ -1,0 +1,22 @@
+# Never commit
+.claude/
+CLAUDE.md
+.env*
+node_modules/
+dist/
+build/
+__pycache__/
+.pytest_cache/
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+
+# Clue bank and finished books stay private
+data/clues/*.jsonl
+output/
+{data*/
+fix_clues.py
+patch_clues.py
+generate_pdf.py
+renderers/pages/front_matter.py

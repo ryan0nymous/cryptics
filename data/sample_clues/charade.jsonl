@@ -1,0 +1,2 @@
+{"id": "charade_001", "device": "charade", "answer": "CARPET", "length": 6, "fodder": ["car", "pet"], "indicator": "", "definition": "Rug", "surface": "Rug found where a car met a pet (6)", "status": "approved", "notes": "made-up sample clue", "book_order": 1}
+{"id": "charade_002", "device": "charade", "answer": "SUNDAY", "length": 6, "fodder": ["sun", "day"], "indicator": "", "definition": "weekend's end", "surface": "Sun and day make the weekend's end (6)", "status": "approved", "notes": "made-up sample clue", "book_order": 2}

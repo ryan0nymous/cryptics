@@ -1,0 +1,2 @@
+{"id": "homophone_001", "device": "homophone", "answer": "KNIGHT", "length": 6, "fodder": ["night"], "indicator": "we hear", "definition": "armoured warrior", "surface": "Night, we hear, for an armoured warrior (6)", "status": "approved", "notes": "made-up sample clue", "book_order": 1}
+{"id": "homophone_002", "device": "homophone", "answer": "FLOUR", "length": 5, "fodder": ["flower"], "indicator": "they say", "definition": "baker's powder", "surface": "Flower, they say, for the baker's powder (5)", "status": "approved", "notes": "made-up sample clue", "book_order": 2}

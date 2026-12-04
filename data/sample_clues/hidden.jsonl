@@ -1,0 +1,2 @@
+{"id": "hidden_001", "device": "hidden", "answer": "TOPIC", "length": 5, "fodder": ["stop", "icy"], "indicator": "seen in", "definition": "Subject", "surface": "Subject seen in stop icy roads (5)", "status": "approved", "notes": "made-up sample clue", "book_order": 1}
+{"id": "hidden_002", "device": "hidden", "answer": "OPERA", "length": 5, "fodder": ["hope", "rain"], "indicator": "Some", "definition": "show", "surface": "Some hope rain will spoil the show (5)", "status": "approved", "notes": "made-up sample clue", "book_order": 2}
